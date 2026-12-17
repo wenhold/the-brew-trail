@@ -3,33 +3,243 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Brew Trail, Pretoria brewery tours (planning draft)</title>
+<title>The Brew Trail · Pretoria craft beer tours</title>
+<meta name="description" content="Pretoria's craft beer road trip. Minibus, driver and tastings at every stop. Pick a 3, 4, 5 or 6 brewery trail, or hop on the Hop Bus. Launching 2027.">
 <meta name="robots" content="noindex">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<meta property="og:title" content="The Brew Trail · We drive. You taste.">
+<meta property="og:description" content="Pretoria's craft beer road trip. Minibus, driver and tastings at every stop. Launching 2027.">
+<meta property="og:image" content="https://wenhold.github.io/the-brew-trail/assets/share.png">
+<meta property="og:url" content="https://wenhold.github.io/the-brew-trail/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2B1A4D">
+<link rel="icon" href="assets/brew-trail-icon_colour.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Fraunces:opsz,wght@9..144,900&family=Oswald:wght@500;700&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121513);--ink:light-dark(#17201b,#eef2ee);--mute:light-dark(#5b665f,#a9b3ac);--band:#123d2c;--foam:#ffd43b;--card:light-dark(#f6f7f5,#1b201d);--line:light-dark(#e3e7e4,#2a312c)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
-.draft{background:var(--foam);color:#17201b;padding:.6rem 1rem;text-align:center;font-weight:600;font-size:.95rem}
-header{background:var(--band);color:#fff;padding:3rem 1.25rem 2.5rem}
-.wrap{max-width:860px;margin:0 auto}h1{font-weight:800;font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 .75rem}
-header p{margin:0;opacity:.9;max-width:38rem}main{padding:2rem 1.25rem 3rem}
-.cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.25rem;color:inherit;text-decoration:none}
-a.card:hover{border-color:var(--band)}a.card h2{margin:0 0 .35rem;font-size:1.2rem}a.card p{margin:0;color:var(--mute)}
-.soon{opacity:.6;pointer-events:none}footer{color:var(--mute);font-size:.85rem;padding:0 1.25rem 2rem}
+:root{color-scheme:light;--jac:#4B2E83;--night:#2B1A4D;--bloom:#A58BD6;--amber:#E9A23B;--amberd:#B86E14;--foam:#F7ECD5;--hop:#7FA83A;--stout:#221A17;--soft:#6B6258}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--foam);color:var(--stout);font:17px/1.6 'Work Sans',system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:900;line-height:1.04;margin:0}
+h2{font-size:clamp(34px,5vw,52px);color:var(--jac);margin-bottom:12px}
+p{margin:0 0 14px;max-width:62ch}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.lbl{font:700 15px 'Oswald',sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--amberd);margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:12px;font:700 17px 'Oswald',sans-serif;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;border:2px solid transparent}
+.btn.a{background:var(--amber);color:var(--night)}
+.btn.p{background:var(--jac);color:var(--foam)}
+.btn.o{border-color:currentColor}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+.draft{background:var(--stout);color:var(--foam);font-size:14px;text-align:center;padding:7px 14px}
+.draft b{color:var(--amber)}
+header{position:sticky;top:0;z-index:10;background:var(--night)}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+header .logo img{height:52px;width:auto}
+header nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+header nav a{flex:none;color:#E5DAF7;text-decoration:none;font:500 16px 'Oswald',sans-serif;letter-spacing:1px;text-transform:uppercase;padding:10px 12px;border-radius:8px}
+header nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+header nav a.btn{color:var(--night);padding:8px 16px;min-height:40px;margin-left:6px}
+@media(max-width:820px){header nav a:not(.btn){display:none}header .logo img{height:36px}}
+
+.hero{position:relative;background:#F6D69B;overflow:hidden}
+.hero .art{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto}
+.hero .art.t{display:none}
+.hero .in{position:relative;padding-top:clamp(28px,3.5vw,56px);padding-bottom:calc(100vw / 2.4 * .56)}
+.hero .txt{max-width:min(46%,560px)}
+.hero h1{font-size:clamp(46px,6.4vw,100px);color:var(--night)}
+.hero h1 span{color:var(--amberd);display:block}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--night);margin:16px 0 22px;font-weight:600}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.o{color:var(--night);background:rgba(246,214,155,.6)}
+.chip{display:inline-block;background:var(--night);color:var(--foam);font:700 14px 'Oswald',sans-serif;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:16px}
+.chip b{color:var(--amber)}
+@media(max-width:900px){.hero .art.w{display:none}.hero .art.t{display:block}.hero .txt{max-width:none}.hero .in{padding-bottom:calc(78vw * .62)}}
+
+section{padding:clamp(56px,8vw,96px) 0}
+.trails .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.trail{background:var(--jac);color:var(--foam);border-radius:18px;padding:22px 22px 24px}
+.trail .n{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.trail .n b{font:400 64px/1 'Alfa Slab One',serif;color:var(--amber)}
+.trail .n span{font:700 17px 'Oswald',sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--bloom)}
+.trail h3{font-size:28px;margin-bottom:6px}
+.trail p{color:#DCD0F0;margin:0;font-size:16px}
+.own{margin-top:16px;border:3px dashed var(--jac);border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.own h3{font:700 26px 'Oswald',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--jac)}
+.own p{margin:4px 0 0}
+.incl{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-weight:600}
+.incl span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--hop);margin-right:8px;vertical-align:1px}
+
+.bus{background:var(--amber);color:var(--night)}
+.bus .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.bus .hb{width:min(100%,430px);margin-bottom:22px}
+.bus h2{font:400 clamp(44px,7vw,84px)/.98 'Alfa Slab One',serif;color:var(--night)}
+.bus .lbl{color:var(--night)}
+.bus p{font-weight:600}
+.loop{position:relative;aspect-ratio:1.44;max-width:600px;width:100%;justify-self:center}
+.loop svg{width:100%;height:100%;overflow:visible}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:8px;font:700 18px 'Oswald',sans-serif;letter-spacing:2px;text-transform:uppercase}
+@media(max-width:820px){.bus .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.how ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.how li{border-top:4px solid var(--jac);padding-top:16px}
+.how li b{display:block;font:400 44px/1 'Alfa Slab One',serif;color:var(--amber);margin-bottom:10px}
+.how h3{font-size:25px;color:var(--jac);margin-bottom:6px}
+
+.map{background:var(--night);color:var(--foam)}
+.map .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.map h2{color:var(--foam)}
+.map .lbl{color:var(--amber)}
+.map p{color:#D9CCEF}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 24px}
+.areas span{background:rgba(165,139,214,.18);color:var(--foam);border-radius:99px;padding:4px 12px;font-size:15px}
+.mapcard{display:block;border-radius:18px;overflow:hidden;background:#F4EFE6;text-decoration:none;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.mapcard svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.map .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.groups .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.box{background:#fff;border-radius:18px;padding:28px;border:1px solid #E6DCC8}
+.box h3{font-size:30px;color:var(--jac);margin-bottom:8px}
+
+.launch{background:var(--jac);color:var(--foam);text-align:center}
+.launch h2{color:var(--foam)}
+.launch p{margin:0 auto 22px;color:#E5DAF7}
+.launch .tag{font:900 clamp(26px,3.4vw,36px)/1.15 'Fraunces',serif;color:var(--amber);margin-bottom:18px}
+
+footer{background:var(--stout);color:#CFC6BA;padding:40px 0 30px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+footer img{width:92px}
+footer .rd{flex-basis:100%;border-top:1px solid #3a302c;padding-top:18px;color:var(--foam);font-weight:700;text-align:center}
 </style>
 </head>
 <body>
-<div class="draft">Planning draft. Breweries, routes and prices are not confirmed and no venue has agreed to take part.</div>
+<div class="draft"><b>Planning draft.</b> Tours, stops and dates are not confirmed and no venue has agreed to take part yet.</div>
+
 <header><div class="wrap">
-<h1>The Brew Trail</h1>
-<p>Brewery tours around Pretoria and Gauteng by minibus, with a driver, so nobody in your group has to drive. Some tours with a guide, some on your own.</p>
+  <a class="logo" href="#top" aria-label="The Brew Trail home"><img src="assets/brew-trail-horizontal_dark.svg" alt="The Brew Trail, Pretoria craft beer tours" width="155" height="44"></a>
+  <nav aria-label="Main">
+    <a href="#trails">Trails</a><a href="#hop-bus">Hop Bus</a><a href="#how">How it works</a><a href="map/">Route map</a>
+    <a class="btn a" href="#launch">Launch list</a>
+  </nav>
 </div></header>
-<main><div class="wrap cards">
-<a class="card" href="map/"><h2>Route map</h2><p>Planned tour routes by region, with every stop, leg distance and drive time.</p></a>
-<a class="card soon" href="#"><h2>Tours and prices</h2><p>Coming later.</p></a>
-<a class="card soon" href="#"><h2>Book a tour</h2><p>Coming later.</p></a>
-</div></main>
-<footer><div class="wrap">Feasibility stage project, Pretoria, South Africa.</div></footer>
+
+<main id="top">
+<section class="hero" aria-labelledby="hero-h">
+  <img class="art w" src="assets/hero-wide.svg" alt="" aria-hidden="true">
+  <img class="art t" src="assets/hero-tall.svg" alt="" aria-hidden="true">
+  <div class="wrap in"><div class="txt">
+    <span class="chip">Pretoria · <b>from 2027</b></span>
+    <h1 id="hero-h">We drive.<span>You taste.</span></h1>
+    <p>Pretoria's craft beer road trip. Minibus, driver and tastings at every stop, so nobody in your group has to drive.</p>
+    <div class="ctas"><a class="btn p" href="#trails">Find your trail</a><a class="btn o" href="map/">See the routes</a></div>
+  </div></div>
+</section>
+
+<section class="trails" id="trails"><div class="wrap">
+  <p class="lbl">Brewery day tours</p>
+  <h2>Pick your trail.</h2>
+  <p>Choose how many breweries you want to visit. Guide optional.</p>
+  <div class="grid" id="tiers"></div>
+  <div class="own">
+    <div><h3>Or design your own</h3><p>Birthdays, bachelors, team days: you pick the stops, we drive.</p></div>
+    <a class="btn p" href="#launch">Ask about a group</a>
+  </div>
+  <div class="incl"><span>Minibus and driver</span><span>Tastings at every stop</span><span>Pickup and drop-off in Menlo Park</span><span>Guide on guided trails</span></div>
+</div></section>
+
+<section class="bus" id="hop-bus"><div class="wrap">
+  <div>
+    <img class="hb" src="assets/hop-bus_colour.svg" alt="Hop Bus by The Brew Trail" width="430" height="139">
+    <h2>Hop on.<br>Hop off.<br>Hop again.</h2>
+    <p style="margin-top:18px">A one-day pass on a loop through Pretoria East. Stay as long as you like at each stop, then catch the next bus.</p>
+    <div class="facts"><span>One day pass</span><span>Bus every ~90 min</span><span>Pretoria East · 2027</span></div>
+  </div>
+  <div class="loop" aria-label="Hop Bus loop: Menlo Park, Silverton, Lynnwood, Faerie Glen and back">
+    <svg viewBox="0 0 600 416" role="img" aria-hidden="true">
+      <ellipse cx="260" cy="210" rx="170" ry="125" fill="none" stroke="#2B1A4D" stroke-width="14"/>
+      <ellipse cx="260" cy="210" rx="170" ry="125" fill="none" stroke="#F7ECD5" stroke-width="4" stroke-dasharray="18 14"/>
+      <g font-family="Oswald" font-weight="700" font-size="22" letter-spacing="1.5" fill="#2B1A4D" stroke="#E9A23B" stroke-width="8" stroke-linejoin="round" paint-order="stroke">
+        <g transform="translate(345 102)"><circle r="24" fill="#F7ECD5" stroke="#2B1A4D" stroke-width="7"/><text y="9" text-anchor="middle" font-size="25" stroke="none">1</text><text x="34" y="-14" text-anchor="start">MENLO PARK</text></g>
+        <g transform="translate(427 232)"><circle r="24" fill="#F7ECD5" stroke="#2B1A4D" stroke-width="7"/><text y="9" text-anchor="middle" font-size="25" stroke="none">2</text><text x="34" y="9" text-anchor="start">SILVERTON</text></g>
+        <g transform="translate(202 327)"><circle r="24" fill="#F7ECD5" stroke="#2B1A4D" stroke-width="7"/><text y="9" text-anchor="middle" font-size="25" stroke="none">3</text><text x="0" y="58" text-anchor="middle">FAERIE GLEN</text></g>
+        <g transform="translate(100 167)"><circle r="24" fill="#F7ECD5" stroke="#2B1A4D" stroke-width="7"/><text y="9" text-anchor="middle" font-size="25" stroke="none">4</text><text x="0" y="-38" text-anchor="middle">LYNNWOOD</text></g>
+      </g>
+      <g transform="translate(160 170) scale(.86)">
+        <rect x="0" y="0" width="210" height="88" rx="16" fill="#4B2E83"/><rect x="0" y="0" width="210" height="22" rx="11" fill="#2B1A4D"/>
+        <g fill="#2B1A4D"><rect x="14" y="26" width="34" height="26" rx="5"/><rect x="56" y="26" width="34" height="26" rx="5"/><rect x="98" y="26" width="34" height="26" rx="5"/><rect x="140" y="26" width="24" height="26" rx="5"/><path d="M170 26h20l14 26h-34z"/></g>
+        <rect x="0" y="60" width="210" height="8" fill="#E9A23B"/>
+        <g fill="#221A17"><circle cx="48" cy="88" r="18"/><circle cx="166" cy="88" r="18"/></g><g fill="#bbb"><circle cx="48" cy="88" r="7"/><circle cx="166" cy="88" r="7"/></g>
+      </g>
+    </svg>
+  </div>
+</div></section>
+
+<section class="how" id="how"><div class="wrap">
+  <p class="lbl">How it works</p>
+  <h2>Your day on the trail.</h2>
+  <ol>
+    <li><b>1</b><h3>Pick a trail</h3><p>Choose a 3, 4, 5 or 6 brewery day, the Hop Bus, or a private trip for your group.</p></li>
+    <li><b>2</b><h3>We pick you up</h3><p>Meet the bus in Menlo Park. Your driver handles the roads, the parking and the timing.</p></li>
+    <li><b>3</b><h3>Taste and explore</h3><p>Tastings at each stop, time to eat, and a guide on guided trails to tell you what's in the glass.</p></li>
+    <li><b>4</b><h3>Home safe</h3><p>We drop you back at the start. Nobody in your group needs to drive.</p></li>
+  </ol>
+</div></section>
+
+<section class="map"><div class="wrap">
+  <div>
+    <p class="lbl">Where we go</p>
+    <h2>Purple streets.<br>Golden pints.</h2>
+    <p>Our trails run through Pretoria East, Centurion and Irene, out to Cullinan, and west to Lanseria and the Magaliesberg. The route map shows every planned stop, with distances and drive times.</p>
+    <div class="areas"><span>Menlo Park</span><span>Lynnwood</span><span>Silverton</span><span>Faerie Glen</span><span>Centurion</span><span>Irene</span><span>Cullinan</span><span>Lanseria</span><span>Magaliesberg</span></div>
+    <a class="btn a" href="map/">Open the route map</a>
+  </div>
+  <a class="mapcard" href="map/" aria-label="Open the route map">
+    <svg viewBox="0 0 600 380" aria-hidden="true">
+      <rect width="600" height="380" fill="#F4EFE6"/>
+      <g stroke="#D9D2C6" stroke-width="5" fill="none" stroke-linecap="round"><path d="M40 330 C160 260 230 250 330 170 S520 70 580 40"/><path d="M120 20 C150 120 170 220 160 370"/><path d="M0 200 C150 190 300 210 600 230"/></g>
+      <path d="M180 210 C230 150 300 140 360 120 S470 150 500 210 C470 270 380 300 300 290 S200 260 180 210" fill="none" stroke="#fff" stroke-width="12"/>
+      <path d="M180 210 C230 150 300 140 360 120 S470 150 500 210 C470 270 380 300 300 290 S200 260 180 210" fill="none" stroke="#4B2E83" stroke-width="6"/>
+      <g font-family="Work Sans" font-size="15" fill="#6B6258"><text x="200" y="250">Menlo Park</text><text x="360" y="102">Silverton</text><text x="420" y="300">Faerie Glen</text><text x="60" y="80">Pretoria</text></g>
+      <g stroke="#fff" stroke-width="4"><circle cx="180" cy="210" r="16" fill="#2B1A4D"/><circle cx="360" cy="120" r="16" fill="#4B2E83"/><circle cx="500" cy="210" r="16" fill="#4B2E83"/><circle cx="300" cy="290" r="16" fill="#4B2E83"/></g>
+      <g fill="#F7ECD5" font-family="Oswald" font-weight="700" font-size="16" text-anchor="middle"><text x="180" y="216">P</text><text x="360" y="126">1</text><text x="500" y="216">2</text><text x="300" y="296">3</text></g>
+      <rect x="380" y="330" width="200" height="36" rx="10" fill="#E9A23B"/><text x="480" y="354" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="17" letter-spacing="1.5" fill="#2B1A4D">OPEN THE MAP →</text>
+    </svg>
+  </a>
+</div></section>
+
+<section class="groups"><div class="wrap">
+  <div class="box"><p class="lbl">Groups</p><h3>Bachelors, birthdays and team days</h3><p>Book the whole bus. Pick the breweries, the pace and the lunch stop, and we'll plan the route.</p></div>
+  <div class="box"><p class="lbl">Gifts</p><h3>Give someone a trail</h3><p>Gift vouchers for any trail, for the beer lover who has every glass already.</p></div>
+  <div class="box"><p class="lbl">Breweries</p><h3>Want us to stop by?</h3><p>We're building our trails with Gauteng's craft breweries. If you'd like to be a stop, we'd love to hear from you.</p></div>
+</div></section>
+
+<section class="launch" id="launch"><div class="wrap">
+  <p class="tag">Hop on. Hop off. Hop again.</p>
+  <h2>Launching in 2027.</h2>
+  <p>Bookings and an enquiry form are coming soon. Check back here for launch dates and first trails.</p>
+  <a class="btn a" href="map/">Explore the routes</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <img src="assets/brew-trail-badge_colour.svg" alt="The Brew Trail badge" width="92" height="92">
+  <p style="margin:0">The Brew Trail · Pretoria craft beer tours<br>Planning draft, 2026. Prices and stops to be confirmed.</p>
+  <p class="rd">Not for sale to persons under the age of 18. Drink responsibly.</p>
+</div></footer>
+
+<script>
+{
+const tiers=[
+  [3,'The Sampler','Half-day intro. Perfect first trail.'],
+  [4,'The Classic','Our signature day out.'],
+  [5,'The Explorer','Go further, taste more.'],
+  [6,'The Marathon','Passport-stamp blitz.']
+];
+document.getElementById('tiers').innerHTML=tiers.map(([n,name,line])=>`<div class="trail"><div class="n"><b>${n}</b><span>breweries</span></div><h3>${name}</h3><p>${line}</p></div>`).join('');
+}
+</script>
 </body>
 </html>
