@@ -75,7 +75,8 @@ section{padding:clamp(56px,8vw,96px) 0}
 
 .bus{background:var(--amber);color:var(--night)}
 .bus .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-.bus .hb{width:min(100%,430px);margin-bottom:22px}
+.bus .hb{width:min(100%,460px);height:auto;margin-bottom:18px}
+.bus .hw{width:min(100%,520px);height:auto}
 .bus h2{font:400 clamp(44px,7vw,84px)/.98 'Alfa Slab One',serif;color:var(--night)}
 .bus .lbl{color:var(--night)}
 .bus p{font-weight:600}
@@ -107,7 +108,7 @@ section{padding:clamp(56px,8vw,96px) 0}
 .launch{background:var(--jac);color:var(--foam);text-align:center}
 .launch h2{color:var(--foam)}
 .launch p{margin:0 auto 22px;color:#E5DAF7}
-.launch .tag{font:900 clamp(26px,3.4vw,36px)/1.15 'Fraunces',serif;color:var(--amber);margin-bottom:18px}
+.launch .tag{margin:0 auto 18px;max-width:none}.launch .tag img{width:min(100%,560px);height:auto;margin:0 auto}
 
 footer{background:var(--stout);color:#CFC6BA;padding:40px 0 30px;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
@@ -152,8 +153,8 @@ footer .rd{flex-basis:100%;border-top:1px solid #3a302c;padding-top:18px;color:v
 
 <section class="bus" id="hop-bus"><div class="wrap">
   <div>
-    <img class="hb" src="assets/hop-bus_colour.svg" alt="Hop Bus by The Brew Trail" width="430" height="139">
-    <h2>Hop on.<br>Hop off.<br>Hop again.</h2>
+    <img class="hb" src="assets/hop-bus-site.svg" alt="Hop Bus by The Brew Trail" width="430" height="132">
+    <h2><img class="hw" src="assets/hop-heading.svg" alt="Hop on. Hop off. Hop again." width="870" height="560"></h2>
     <p style="margin-top:18px">A one-day pass on a loop through Pretoria East. Stay as long as you like at each stop, then catch the next bus.</p>
     <div class="facts"><span>One day pass</span><span>Bus every ~90 min</span><span>Pretoria East · 2027</span></div>
   </div>
@@ -217,7 +218,7 @@ footer .rd{flex-basis:100%;border-top:1px solid #3a302c;padding-top:18px;color:v
 </div></section>
 
 <section class="launch" id="launch"><div class="wrap">
-  <p class="tag">Hop on. Hop off. Hop again.</p>
+  <p class="tag"><img src="assets/hop-tagline.svg" alt="Hop on. Hop off. Hop again." width="1059" height="120"></p>
   <h2>Launching in 2027.</h2>
   <p>Bookings and an enquiry form are coming soon. Check back here for launch dates and first trails.</p>
   <a class="btn a" href="map/">Explore the routes</a>
